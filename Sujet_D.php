@@ -41,9 +41,9 @@ function colle($x, $y)
         return $esp;
     }//fct des espaces
 
-    //print_row($x);
+    print_row($x);
     print_col($y);
-    //print_row($x);
+    print_row($x);
 }
 
 
